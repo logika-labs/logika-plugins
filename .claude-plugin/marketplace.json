@@ -1,0 +1,15 @@
+{
+  "name": "logika",
+  "description": "Logika's plugins for coding agents",
+  "owner": {
+    "name": "Logika",
+    "email": "support@logika.host"
+  },
+  "plugins": [
+    {
+      "name": "logika",
+      "source": "./logika",
+      "description": "Set up Logika in a repository: install the CLI, sign in, initialize and instrument it"
+    }
+  ]
+}
