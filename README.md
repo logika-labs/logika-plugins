@@ -15,6 +15,14 @@ Claude Code:
 /plugin install logika@logika
 ```
 
+Antigravity (`agy`):
+
+```
+agy plugin install https://github.com/logika-labs/logika-plugins/tree/main/logika
+```
+
+Cursor: install Logika from the marketplace, or add this repository as a team marketplace (`.cursor-plugin/marketplace.json` lists the plugin).
+
 Any agent that reads skills:
 
 ```

@@ -9,6 +9,7 @@
     {
       "name": "logika",
       "source": "./logika",
+      "version": "1.0.0",
       "description": "Set up Logika in a repository: install the CLI, sign in, initialize and instrument it"
     }
   ]

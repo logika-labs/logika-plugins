@@ -1,7 +1,7 @@
 {
   "name": "logika",
   "displayName": "Logika",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Set up Logika in a repository: install the logika CLI, sign in, initialize the repository, then instrument it so production errors and anomalies come back to your coding agent to fix.",
   "author": {
     "name": "Logika",

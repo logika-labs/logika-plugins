@@ -1,6 +1,6 @@
 {
   "name": "logika",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Set up Logika in a repository: install the logika CLI, sign in, initialize the repository, then instrument it so production errors and anomalies come back to your coding agent to fix.",
   "author": {
     "name": "Logika",
@@ -14,8 +14,8 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Logika",
-    "shortDescription": "Production feedback for agents",
-    "longDescription": "Logika is observability and analytics for coding agents. This plugin sets it up in the repository you are working in: it installs the logika command line (from Homebrew or logika.host's installer), has you sign in to Logika in your browser, initializes the repository (logika.json, an AGENTS.md section, the hooks and skills of the coding agents it finds, and nock), and then instruments the code, an area at a time, following the documentation built into the CLI. Once instrumented, your application sends its spans to Logika, which judges production against the rules in logika.json and raises what goes wrong for your coding agent to fix. It needs a Logika account; the sign-in creates one. It is for developers of web services, workers, CLIs and apps written in Python, TypeScript, Rust, Java, Go, .NET or Ruby.",
+    "shortDescription": "Logs your agent can act on",
+    "longDescription": "Logika is observability and analytics for coding agents. This plugin sets it up in the repository you are working in: it installs the logika command line (from Homebrew or logika.host's installer), has you sign in to Logika in your browser, initializes the repository (logika.json, an AGENTS.md section, the hooks and skills of the coding agents it finds, and nock), and then instruments the code, an area at a time, with nock's logika-instrument skill, which logika init sets up. Once instrumented, your application sends its spans to Logika, which judges production against the rules in logika.json and raises what goes wrong for your coding agent to fix. It needs a Logika account; the sign-in creates one. It is for developers of web services, workers, CLIs and apps written in Python, TypeScript, Rust, Java, Go, .NET, Ruby or C++.",
     "developerName": "Logika",
     "category": "Developer Tools",
     "capabilities": [],
