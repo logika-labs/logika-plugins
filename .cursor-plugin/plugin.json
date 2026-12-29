@@ -1,0 +1,22 @@
+{
+  "name": "logika",
+  "version": "1.0.0",
+  "description": "Set up Logika in a repository: install the logika CLI, sign in, initialize the repository, then instrument it so production errors and anomalies come back to your coding agent to fix.",
+  "author": {
+    "name": "Logika",
+    "email": "support@logika.host"
+  },
+  "homepage": "https://logika.host/docs/cli/",
+  "repository": "https://github.com/logika-labs/logika-plugins",
+  "license": "MIT",
+  "keywords": [
+    "observability",
+    "monitoring",
+    "analytics",
+    "opentelemetry",
+    "tracing",
+    "errors"
+  ],
+  "logo": "logika/assets/logo.png",
+  "skills": "./logika/skills/"
+}
